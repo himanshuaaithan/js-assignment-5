@@ -64,16 +64,76 @@
 // 15. Keep asking number until user enters an even number
 // Use while loop. Stop only if input is even.
 
+// let num = +prompt("no bto")
+
+// while(num%2!==0){
+//     num = +prompt("no bto")   
+// }
+// console.log(`your num ${num} is even num`)
+
+
 // 16. Print numbers between two user inputs
 // Input start and end using prompt() → print all between.
+// let start = +prompt(" start no bato")
+// let end =+prompt("last no btao")
+
+// for(let i=start; i<end; i++){
+//     console.log(i)
+// }
+
 
 // 17. Print only first 3 odd numbers from 1 to 20
 // Use loop. Stop with break after 3 odd prints.
 
+// let counnt = 0;
+// for (let i = 1; i < 20; i++) {
+  
+//     if (i % 2 !== 0 && counnt<3) {
+//          counnt++
+//         console.log(i)
+//     } 
+// }
+
+
+
 // 18. Ask user 5 numbers. Count how many are positive
 // Use loop + condition + counter.
+
+
+// let counter =0 
+// for(let i =1; i<=5; i++){
+//     num = +prompt("no do ")
+//     if(num>0){
+//         counter++
+//     }
+// }
+// console.log(` you type ${counter} times positive num`)
+
+
 
 // 19. ATM Simulator – Allow 3 withdrawals
 // Start with ₹1000 balance. Ask withdrawal amount 3 times.
 // If enough balance → deduct
 // Else → print “Insufficient balance”
+
+
+// let balance = 1000;
+
+// let flag = false;
+// let counter = 0;
+
+// while (balance > 0 && counter < 3) {
+//     let withdraw = +prompt(`Your balance is ${balance}. Withdraw in 3 times`);
+//     counter++;
+
+//     if (withdraw <= balance) {
+//         balance -= withdraw;
+//     } else {
+//         flag = true;
+//         break;
+//     }
+// }
+
+// if (flag === true) {
+//     console.log(`Itne to paise hi nahi hain bhai`);
+// }
